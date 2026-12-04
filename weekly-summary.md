@@ -18,7 +18,7 @@
 | Passed | [ ] |
 | Failed | [ ] |
 | Blocked | [ ] |
-| Pass rate (passed ÷ executed, excluding blocked) | [ ]% |
+| Pass rate (passed ÷ (executed − blocked)) | [ ]% |
 
 ### Defects
 

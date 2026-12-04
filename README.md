@@ -2,7 +2,11 @@
 
 A practical quality assurance portfolio for evaluating an AI assistant's everyday chief-of-staff tasks in WhatsApp. The project uses reproducible test cases, evidence-backed defect reports, retesting, and concise weekly summaries.
 
-> **Project status:** Starter project. Replace the profile and device placeholders, execute the tests, and record only observed results. No product results are claimed in this repository until testing is completed.
+> **Project status:** QA portfolio starter with an interview demo dashboard. The dashboard's sample outcomes are synthetic and are not claims about a live product. Replace them with observed results only after executing the tests.
+
+## Interview demo
+
+Open [`dashboard.html`](dashboard.html) in a browser for a self-contained walkthrough. It includes an interactive test run, search and status filters, expandable test details, a linked sample defect, and a coverage summary. All run outcomes are clearly marked as illustrative; do not present them as real product findings.
 
 ## At a glance
 
@@ -18,6 +22,7 @@ A practical quality assurance portfolio for evaluating an AI assistant's everyda
 
 | Path | Purpose |
 |---|---|
+| [`dashboard.html`](dashboard.html) | Self-contained, interactive portfolio demo for interview walkthroughs; sample outcomes are synthetic |
 | [`test-cases.csv`](test-cases.csv) | 45 starter scenarios with expected outcomes and fields for observed results |
 | [`bug-reports.csv`](bug-reports.csv) | Defect log with reproduction, impact, evidence, and retest fields |
 | [`weekly-summary.md`](weekly-summary.md) | Reusable weekly reporting template |
